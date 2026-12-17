@@ -4,6 +4,8 @@
 
 [<img src="./link-portfolio.svg" alt="Portfolio" width="142" height="42" />](https://sina-rezghian.github.io/) &nbsp; [<img src="./link-linkedin.svg" alt="LinkedIn" width="142" height="42" />](https://www.linkedin.com/in/sina-rezghian-7637b1191/) &nbsp; [<img src="./link-contact.svg" alt="Contact" width="142" height="42" />](https://sina-rezghian.github.io/#contact)
 
+[<img src="./link-email.svg" alt="Email" width="142" height="42" />](mailto:sina.rezghian@gmail.com) &nbsp; [<img src="./link-telegram.svg" alt="Telegram" width="142" height="42" />](https://t.me/srz20036) &nbsp; [<img src="./link-whatsapp.svg" alt="WhatsApp" width="142" height="42" />](https://wa.me/989144504158?s=p)
+
 </div>
 
 I help businesses keep their systems running, troubleshoot complex technical issues and build software that solves practical operational problems. My experience spans remote technical support for the UK market, Cisco networking, infrastructure and commercial full-stack development.
