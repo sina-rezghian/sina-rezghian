@@ -26,6 +26,20 @@ I help businesses keep their systems running, troubleshoot complex technical iss
 
 [Research overview and roadmap →](https://github.com/sina-rezghian/cybertwin-showcase)
 
+## Additional projects
+
+### [JobBoard](https://github.com/sina-rezghian/jobboard)
+
+**Django · Python · PostgreSQL** — Academic full-stack recruitment platform with separate employer and job-seeker workflows, a custom user model, token-based email activation, job search, resume uploads, application tracking, interview scheduling and profile-based recommendations. Includes seed data, tests and a simulated SMS activation flow.
+
+### [Saray Restaurant](https://github.com/AmirHossein143/saray-restaurant)
+
+**HTML · CSS · Bootstrap · Django (team project)** — Persian RTL restaurant website with a database-driven menu and table reservation workflow. My recorded contributions include initial frontend implementation, menu and slider refinements, footer edits and menu spreadsheet data. Later Django functionality was developed within the shared project.
+
+### [Tic-Tac-Toe Minimax](https://github.com/AmirHossein143/tic_tac_toe_minimax)
+
+**Python · Tkinter · Algorithms** — Related educational project demonstrating configurable board sizes, depth-limited minimax, alpha-beta pruning and memoization. Source repository maintained by AmirHossein143.
+
 ## Technical capabilities
 
 | Discipline | Technologies and practical experience |
