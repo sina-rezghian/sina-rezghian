@@ -38,7 +38,7 @@ I help businesses keep their systems running, troubleshoot complex technical iss
 
 ### [Tic-Tac-Toe Minimax](https://github.com/AmirHossein143/tic_tac_toe_minimax)
 
-**Python · Tkinter · Algorithms** — Related educational project demonstrating configurable board sizes, depth-limited minimax, alpha-beta pruning and memoization. Source repository maintained by AmirHossein143.
+**Python · Tkinter · Algorithms** — Co-developed with AmirHossein Poudratchi across the full Python/Tkinter implementation, including configurable board sizes, depth-limited minimax, alpha-beta pruning, memoization and the game interface. Published through my teammate’s GitHub repository.
 
 ## Technical capabilities
 
