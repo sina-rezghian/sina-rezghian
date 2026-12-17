@@ -2,7 +2,7 @@
 
 <img src="./profile-hero.svg" width="100%" alt="Sina Rezghian — IT Support, Network Engineering and Full-Stack Development" />
 
-[**Portfolio**](https://sina-rezghian.github.io/) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/sina-rezghian-7637b1191/) &nbsp;·&nbsp; [**Contact**](https://sina-rezghian.github.io/#contact)
+[<img src="./link-portfolio.svg" alt="Portfolio" width="142" height="42" />](https://sina-rezghian.github.io/) &nbsp; [<img src="./link-linkedin.svg" alt="LinkedIn" width="142" height="42" />](https://www.linkedin.com/in/sina-rezghian-7637b1191/) &nbsp; [<img src="./link-contact.svg" alt="Contact" width="142" height="42" />](https://sina-rezghian.github.io/#contact)
 
 </div>
 
