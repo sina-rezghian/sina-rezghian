@@ -1,37 +1,48 @@
-# Sina Rezghian
+<div align="center">
 
-**IT Support · Network Engineering · Full-Stack Development**
+<img src="./profile-hero.svg" width="100%" alt="Sina Rezghian — IT Support, Network Engineering and Full-Stack Development" />
+
+[**Portfolio**](https://sina-rezghian.github.io/) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/sina-rezghian-7637b1191/) &nbsp;·&nbsp; [**Contact**](https://sina-rezghian.github.io/#contact)
+
+</div>
 
 I help businesses keep their systems running, troubleshoot complex technical issues and build software that solves practical operational problems. My experience spans remote technical support for the UK market, Cisco networking, infrastructure and commercial full-stack development.
 
-[**Portfolio**](https://sina-rezghian.github.io/) · [LinkedIn](https://www.linkedin.com/in/sina-rezghian-7637b1191/)
-
-Based in Tabriz, Iran · Open to remote opportunities
-
----
+<img src="./profile-boot.svg" width="100%" alt="Terminal: technical support, network engineering, full-stack development and CyberTwin research" />
 
 ## Selected work
 
-| Project | Focus | Status |
-| --- | --- | --- |
-| [**Moadian**](https://github.com/sina-rezghian/moadian-showcase) | AI-assisted multi-tenant e-invoicing; invoice ingestion, accounting review and tax API integration | Commercial project · 10 client companies · proprietary |
-| [**CyberTwin**](https://github.com/sina-rezghian/cybertwin-showcase) | Network discovery, evidence-based network modeling and digital-twin research | In development |
-| [**Technical portfolio**](https://sina-rezghian.github.io/) | Selected work, experience and technical capabilities | Live |
+[<img src="./moadian-card.svg" width="100%" alt="Moadian: AI-assisted multi-tenant e-invoicing, 10 client companies. Input, matching, human review and submission." />](https://github.com/sina-rezghian/moadian-showcase)
+
+**Moadian** — commercial accounting software combining invoice intake, AI-assisted catalog matching, human review and tax API integration. My work spans product design, frontend, backend, data modeling and integration.
+
+[Technical case study and conceptual architecture →](https://github.com/sina-rezghian/moadian-showcase) · Proprietary source remains private.
+
+[<img src="./cybertwin-card.svg" width="100%" alt="CyberTwin: scanner foundation implemented; reconstruction, isolated lab and validation are planned." />](https://github.com/sina-rezghian/cybertwin-showcase)
+
+**CyberTwin** — ongoing research in authorized network discovery and evidence-based logical network modeling. The scanner foundation is implemented; digital twin generation, isolated lab orchestration and validation are planned.
+
+[Research overview and roadmap →](https://github.com/sina-rezghian/cybertwin-showcase)
 
 ## Technical capabilities
 
 | Discipline | Technologies and practical experience |
 | --- | --- |
-| IT & application support | Windows, remote troubleshooting, SQL diagnostics, Zoho CRM, AnyDesk, LogMeIn, Supremo |
-| Network engineering | Cisco IOS, routing and switching, VLANs, OSPF, EIGRP, NAT/PAT, ACLs, VPN, Wireshark, Nmap |
-| Systems & infrastructure | Windows Server, Active Directory, Linux, VMware vSphere, Synology NAS, PowerShell, Bash, Docker |
-| Software development | TypeScript, JavaScript, React, Next.js, Python, Django, REST APIs, PostgreSQL, MySQL, Git |
+| **IT & application support** | Windows, remote troubleshooting, SQL diagnostics, Zoho CRM, AnyDesk, LogMeIn, Supremo |
+| **Network engineering** | Cisco IOS, routing and switching, VLANs, OSPF, EIGRP, NAT/PAT, ACLs, VPN, Wireshark, Nmap |
+| **Systems & infrastructure** | Windows Server, Active Directory, Linux, VMware vSphere, Synology NAS, PowerShell, Bash, Docker |
+| **Software development** | TypeScript, JavaScript, React, Next.js, Python, Django, REST APIs, PostgreSQL, MySQL, Git |
 
 ## Professional experience
 
-- **Technical Support Specialist** — Mar 2024–Nov 2026. Provided first- and second-line technical and application support, independently resolving Windows, networking and business application incidents, with escalation of sensitive backend and API issues to developers. Supported UK business clients in English and Turkish.
-- **Freelance Network Engineer** — 2026–present. Passive and active network design, structured cabling, Cisco configuration and connectivity troubleshooting.
-- **Freelance Full-Stack Developer** — 2021–present. Commercial web and business software projects, covering frontend, APIs, backend development, relational databases and product delivery.
+**Technical Support Specialist** · Mar 2024–Nov 2026  
+Provided first- and second-line technical and application support, independently resolving Windows, networking and business application incidents, with escalation of sensitive backend and API issues to developers. Supported UK business clients in English and Turkish.
+
+**Freelance Network Engineer** · 2026–present  
+Passive and active network design, structured cabling, Cisco configuration and connectivity troubleshooting.
+
+**Freelance Full-Stack Developer** · 2021–present  
+Commercial web and business software projects, covering frontend, APIs, backend development, relational databases and product delivery.
 
 ## Education & professional development
 
@@ -43,6 +54,16 @@ Based in Tabriz, Iran · Open to remote opportunities
 
 **Languages:** English (advanced professional, self-assessed), Persian, Azerbaijani and Turkish (native).
 
+## GitHub activity
+
+<img src="./profile-telemetry.svg" width="100%" alt="Public GitHub activity statistics from GitHub API; see native activity graph below for contribution history" />
+
+<sub>Generated locally in this repository using Python and GitHub Actions. Only GitHub API data is used; no third-party stats cards or fabricated metrics.</sub>
+
 ---
 
-For opportunities and project discussions, visit my [portfolio](https://sina-rezghian.github.io/#contact) or connect with me on [LinkedIn](https://www.linkedin.com/in/sina-rezghian-7637b1191/).
+<div align="center">
+
+**Open to remote opportunities** · [Explore my portfolio](https://sina-rezghian.github.io/) · [Connect with me on LinkedIn](https://www.linkedin.com/in/sina-rezghian-7637b1191/)
+
+</div>
