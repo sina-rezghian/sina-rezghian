@@ -28,13 +28,19 @@ I help businesses keep their systems running, troubleshoot complex technical iss
 
 ## Additional projects
 
-### [JobBoard](https://github.com/sina-rezghian/jobboard)
+### JobBoard — Interactive recruitment platform
 
-**Django · Python · PostgreSQL** — Academic full-stack recruitment platform with separate employer and job-seeker workflows, a custom user model, token-based email activation, job search, resume uploads, application tracking, interview scheduling and profile-based recommendations. Includes seed data, tests and a simulated SMS activation flow.
+**Next.js · React · TypeScript · Django REST Framework · PostgreSQL · Vercel** — A working two-sided recruitment platform. Employers can publish vacancies, review applicants and schedule interviews; candidates can search and save jobs, apply with sample PDFs, and track application status and notifications. The public demo provides isolated visitor workspaces with role switching, persistence and reset. Validated with 39 Django tests and 10 Playwright tests, including two public-deployment scenarios.
 
-### [Saray Restaurant](https://github.com/AmirHossein143/saray-restaurant)
+[**Launch interactive demo**](https://jobboard-portfolio-demo.vercel.app/) · [Deployed source & documentation](https://github.com/sina-rezghian/jobboard/tree/portfolio-demo) · [Verification run](https://github.com/sina-rezghian/jobboard/actions/runs/50375219009)
 
-**HTML · CSS · Bootstrap · Django (team project)** — Persian RTL restaurant website with a database-driven menu and table reservation workflow. My recorded contributions include initial frontend implementation, menu and slider refinements, footer edits and menu spreadsheet data. Later Django functionality was developed within the shared project.
+### Saray Restaurant — Localized restaurant website
+
+**Python · Django · JavaScript · PostgreSQL · Vercel** — Collaborative Persian RTL restaurant website with a database-driven menu, localized search and Jalali reservation interface. The full team project includes booking management and a superuser-only Data Studio. My contributions include initial frontend implementation, menu and slider refinements, footer edits, menu data preparation and portfolio deployment adaptation.
+
+[**Explore live showcase**](https://saray-restaurant-demo.vercel.app/) · [Deployment fork](https://github.com/sina-rezghian/saray-restaurant) · [Original team repository](https://github.com/AmirHossein143/saray-restaurant)
+
+*Public showcase is read-only: real bookings and management access are disabled.*
 
 ### [Tic-Tac-Toe Minimax](https://github.com/AmirHossein143/tic_tac_toe_minimax)
 
