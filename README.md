@@ -55,27 +55,6 @@ I help businesses keep their systems running, troubleshoot complex technical iss
 | **Systems & infrastructure** | Windows Server, Active Directory, Linux, VMware vSphere, Synology NAS, PowerShell, Bash, Docker |
 | **Software development** | TypeScript, JavaScript, React, Next.js, Python, Django, REST APIs, PostgreSQL, MySQL, Git |
 
-## Professional experience
-
-**Technical Support Specialist** · Mar 2024–Nov 2026  
-Provided first- and second-line technical and application support, independently resolving Windows, networking and business application incidents, with escalation of sensitive backend and API issues to developers. Supported UK business clients in English and Turkish.
-
-**Freelance Network Engineer** · 2026–present  
-Passive and active network design, structured cabling, Cisco configuration and connectivity troubleshooting.
-
-**Freelance Full-Stack Developer** · 2021–present  
-Commercial web and business software projects, covering frontend, APIs, backend development, relational databases and product delivery.
-
-## Education & professional development
-
-**BSc Computer Science** — Azarbaijan Shahid Madani University (2022–2026)
-
-- Advanced React — Meta / Coursera
-- Networking — TVTO certifications in CCNA and Network+ subject areas
-- Additional hands-on training — Windows Server, LPIC-1 coursework and VMware VCA/VCP training
-
-**Languages:** English (advanced professional, self-assessed), Persian, Azerbaijani and Turkish (native).
-
 ## GitHub activity
 
 <img src="./profile-telemetry.svg" width="100%" alt="Public GitHub activity statistics from GitHub API; see native activity graph below for contribution history" />
